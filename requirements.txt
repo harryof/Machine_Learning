@@ -1,0 +1,22 @@
+# Верхнеуровневые зависимости курса. Установка:
+#   .venv\Scripts\python.exe -m pip install -r requirements.txt
+# Точные версии всего дерева (для полного воспроизведения) — в requirements.lock.txt
+
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.1
+seaborn==0.13.2
+scikit-learn==1.9.0
+openpyxl==3.1.5
+
+# --- глубокое обучение (CPU-сборки) ---
+# torch ставится с отдельного индекса:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch==2.14.0+cpu
+torchvision==0.29.0+cpu
+tensorflow==2.21.0
+
+# --- ноутбуки ---
+jupyterlab==4.6.3
+ipykernel==7.3.0
